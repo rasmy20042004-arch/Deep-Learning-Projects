@@ -1,0 +1,13 @@
+Audio: Data\Cars\Street_Sounds____60min__Sleep_Video_057.wav
+Prediction: Car
+Confidence: 99.06%
+
+Class probabilities:
+Car: 99.06%
+Motorcycle: 0.16%
+Bicycle: 0.14%
+Airplane: 0.14%
+Bus: 0.13%
+Train: 0.13%
+Helicopter: 0.12%
+Truck: 0.11%

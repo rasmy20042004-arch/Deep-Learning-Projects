@@ -1,0 +1,14 @@
+              precision    recall  f1-score   support
+
+    Airplane     0.9211    0.9459    0.9333        37
+     Bicycle     1.0000    1.0000    1.0000        37
+         Car     0.9697    0.9143    0.9412        35
+  Helicopter     0.9487    1.0000    0.9737        37
+  Motorcycle     0.9487    1.0000    0.9737        37
+       Train     1.0000    0.9730    0.9863        37
+       Truck     0.9444    0.9189    0.9315        37
+         Bus     1.0000    0.9730    0.9863        37
+
+    accuracy                         0.9660       294
+   macro avg     0.9666    0.9656    0.9657       294
+weighted avg     0.9666    0.9660    0.9659       294

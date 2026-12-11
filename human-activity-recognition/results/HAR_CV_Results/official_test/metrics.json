@@ -1,0 +1,9 @@
+{
+    "test_samples": 2947,
+    "test_subjects": 9,
+    "accuracy": 0.9328130302002036,
+    "macro_precision": 0.9336876166049101,
+    "macro_recall": 0.9345579283370863,
+    "macro_f1": 0.9338072063389009,
+    "weighted_f1": 0.9326248975434971
+}

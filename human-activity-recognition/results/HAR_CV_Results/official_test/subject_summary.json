@@ -1,0 +1,6 @@
+{
+    "mean_subject_accuracy": 0.9265191838967419,
+    "std_subject_accuracy": 0.08941279554112963,
+    "worst_subject_accuracy": 0.7448979591836735,
+    "best_subject_accuracy": 1.0
+}

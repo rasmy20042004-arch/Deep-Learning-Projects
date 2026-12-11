@@ -1,0 +1,7 @@
+{
+  "test_accuracy": 0.9659863945578231,
+  "test_macro_f1": 0.965748476751912,
+  "best_val_macro_f1": 0.9867034101442897,
+  "best_epoch": 6,
+  "num_test_images": 294
+}

@@ -1,0 +1,13 @@
+Audio: Data\Train\Relaxing_Night_Train_Journey_Sounds_LHB_Tracksounds_+_EMD__Uncut_Train_Journey_5_009.wav
+Prediction: Train
+Confidence: 90.22%
+
+Class probabilities:
+Train: 90.22%
+Airplane: 2.16%
+Car: 2.11%
+Bus: 1.49%
+Truck: 1.48%
+Bicycle: 0.91%
+Helicopter: 0.88%
+Motorcycle: 0.75%

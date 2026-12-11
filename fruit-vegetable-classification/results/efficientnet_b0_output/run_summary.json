@@ -1,0 +1,25 @@
+{
+  "architecture": "EfficientNet-B0",
+  "pretrained": true,
+  "num_classes": 36,
+  "train_images": 2319,
+  "validation_images": 290,
+  "test_images": 289,
+  "stage1_best_val_macro_f1": 0.8501620395905741,
+  "stage2_best_val_macro_f1": 0.8554111177111693,
+  "validation_metrics": {
+    "accuracy": 0.8586206896551725,
+    "macro_f1": 0.8554111177111693,
+    "weighted_f1": 0.8591464648419916,
+    "top5_accuracy": 0.9862068891525269
+  },
+  "test_metrics": {
+    "accuracy": 0.8339100346020761,
+    "macro_f1": 0.8325236799759504,
+    "weighted_f1": 0.833522555958735,
+    "top5_accuracy": 0.9653978943824768
+  },
+  "temperature": 0.8004583120346069,
+  "training_minutes": 36.263574620087944,
+  "best_model": "efficientnet_b0_output\\best_efficientnet_b0.pth"
+}

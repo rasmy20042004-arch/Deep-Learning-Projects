@@ -1,0 +1,11 @@
+{
+  "device": "cuda",
+  "classes": 36,
+  "train_images": 2319,
+  "validation_images": 290,
+  "test_images": 289,
+  "best_val_macro_f1": 0.5597114704509151,
+  "temperature": 0.9621126651763916,
+  "training_minutes": 129.71621667544048,
+  "best_model": "cnn_pipeline_output\\best_cnn_model.pth"
+}

@@ -1,0 +1,6 @@
+{
+    "SITTING_to_STANDING_errors": 81,
+    "STANDING_to_SITTING_errors": 82,
+    "mean_confidence_SITTING_to_STANDING": 0.8394783139228821,
+    "mean_confidence_STANDING_to_SITTING": 0.7160724997520447
+}

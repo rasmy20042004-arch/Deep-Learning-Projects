@@ -1,0 +1,37 @@
+class,weight
+apple,1.1301169
+banana,1.1106322
+beetroot,1.0389785
+bell pepper,0.9760101
+cabbage,0.9760101
+capsicum,0.96144277
+carrot,1.0389785
+cauliflower,1.0736111
+chilli pepper,0.94730395
+corn,1.1301169
+cucumber,0.93357486
+eggplant,1.0389785
+garlic,0.9202381
+ginger,1.238782
+grapes,0.8475877
+jalepeno,0.9760101
+kiwi,0.96144277
+lemon,1.056011
+lettuce,0.8704955
+mango,1.056011
+onion,1.0065104
+orange,1.238782
+paprika,1.0736111
+pear,0.9910256
+peas,0.8704955
+pineapple,0.8704955
+pomegranate,1.0736111
+potato,1.1106322
+raddish,1.0389785
+soy beans,0.8475877
+spinach,0.8946759
+sweetcorn,1.1106322
+sweetpotato,1.1929013
+tomato,0.8946759
+turnip,0.88242006
+watermelon,1.0065104
